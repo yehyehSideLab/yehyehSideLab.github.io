@@ -1,9 +1,9 @@
 {
   "version": 1,
   "site_id": "inktune",
-  "release_id": "f7ba25d0e5923e6d0f30d3b9b077ca31fd9999d66bfebdd10c3c44a6d7125cfc",
-  "previous_release_id": "c8319da99f8a1077dd9d2ba8a4122a71f18670ab43fdbb35189bf22f9f3fe3a5",
-  "created_at": "2026-11-29T05:26:44.386055+00:00",
+  "release_id": "b885a56b1311606b601ae0dabfcd8e8032ae604b25e22e4a7a5990a98f736d07",
+  "previous_release_id": "f7ba25d0e5923e6d0f30d3b9b077ca31fd9999d66bfebdd10c3c44a6d7125cfc",
+  "created_at": "2026-11-29T07:00:17.390843+00:00",
   "files": [
     {
       "path": "assets/index-B0PCepAX.css",
@@ -11,13 +11,13 @@
       "size": 10003
     },
     {
-      "path": "assets/index-Bw_rHkaS.js",
-      "sha256": "cb8156bad307255955532fc4705996b3c166a42c53c89576be0e6cd798115427",
-      "size": 260560
+      "path": "assets/index-CeQWBB9F.js",
+      "sha256": "022d88b75b094a560d5d402d5a33a895405bc1bc874b36ff55b158c2bc0f9282",
+      "size": 289520
     },
     {
       "path": "index.html",
-      "sha256": "942b9a718377e309742dbb72d38bcfb791c9fa381e4b8933d2c654c7e3275083",
+      "sha256": "5e9bf9afdc681718b03eef621247233e98fecebc68704708d419272fd1a7cd54",
       "size": 514
     }
   ]
