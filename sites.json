@@ -16,7 +16,7 @@
     {
       "id": "inktune",
       "title": "InkTune · 纸上回神",
-      "description": "v4 InkBrush renderer, P2-Home art, 60fps RAF & WebAudio fix",
+      "description": "Wave 1 PR #1 merged: all 16 main episodes, loud audio & specimens overhaul",
       "path": "inktune/"
     },
     {
