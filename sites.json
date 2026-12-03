@@ -16,7 +16,7 @@
     {
       "id": "inktune",
       "title": "InkTune · 纸上回神",
-      "description": "v4 physical engine, somatic arc, adult dry tone & Ink attention",
+      "description": "v4 InkBrush renderer, P2-Home art, 60fps RAF & WebAudio fix",
       "path": "inktune/"
     },
     {
