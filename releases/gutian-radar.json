@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "site_id": "gutian-radar",
+  "release_id": "5821794baf9f571f739360cc4d881c3d404aa8b6724261eb13a2110f87ac6bc0",
+  "previous_release_id": null,
+  "created_at": "2026-12-03T16:11:15.508548+00:00",
+  "files": [
+    {
+      "path": "assets/index-6cqphR77.css",
+      "sha256": "3ea499812c6abe56c762c0f450c668adb024d0ae97f74f2d1fd29e96fc68b907",
+      "size": 18059
+    },
+    {
+      "path": "assets/index-cHNZJSAo.js",
+      "sha256": "9d62c6e3be31648907b83811e7017b7ac5d5d4688bbb43a3f553f5fed1b86e23",
+      "size": 555781
+    },
+    {
+      "path": "index.html",
+      "sha256": "49d817ed4088a521a152cf112f6824e66c96f84c8a9a48b520a511f6550649c7",
+      "size": 426
+    }
+  ]
+}

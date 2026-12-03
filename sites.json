@@ -18,6 +18,12 @@
       "title": "InkTune · 纸上回神",
       "description": "v4 physical engine, somatic arc, adult dry tone & Ink attention",
       "path": "inktune/"
+    },
+    {
+      "id": "gutian-radar",
+      "title": "LongTail Radar · 长尾情报雷达",
+      "description": "特种化学品海外原料与源头原厂发现工作台",
+      "path": "gutian-radar/"
     }
   ]
 }
