@@ -1,9 +1,9 @@
 {
   "version": 1,
   "site_id": "gutian-radar",
-  "release_id": "496fe3f7d856b9b75bda988c4c8913beb7dddfa3a18194e332de9643211e5a43",
-  "previous_release_id": "5821794baf9f571f739360cc4d881c3d404aa8b6724261eb13a2110f87ac6bc0",
-  "created_at": "2026-12-03T17:52:13.015708+00:00",
+  "release_id": "b6e2fb5075eb923999f4c44831a3b533f941eb51e5240a194be919d2efa601e3",
+  "previous_release_id": "496fe3f7d856b9b75bda988c4c8913beb7dddfa3a18194e332de9643211e5a43",
+  "created_at": "2026-12-04T03:54:58.561547+00:00",
   "files": [
     {
       "path": "assets/index-6cqphR77.css",
@@ -11,13 +11,13 @@
       "size": 18059
     },
     {
-      "path": "assets/index-B-3M6XZr.js",
-      "sha256": "7d2e175a28c81ab160454a9a65b019686b5f3fa3e22d2e7ab8c5f612c03cc7c9",
-      "size": 555892
+      "path": "assets/index-DKFTMo9M.js",
+      "sha256": "79fa8eb23e1b4c7ecbd6750c0d9c938fa3d356b9fd2010c15c9a30388799f161",
+      "size": 560603
     },
     {
       "path": "index.html",
-      "sha256": "de947be9a4ef7c6b000eaf6fb366abe72d4e55b822e4d3dcb1fb02b374bf766c",
+      "sha256": "9276e7c736fdaa79a297d601e92d3c79c6c4e7715498e9f4e4c4d8326b43da44",
       "size": 426
     }
   ]
