@@ -1,14 +1,14 @@
 {
   "version": 1,
   "site_id": "inktune",
-  "release_id": "2c2e44e560b31e98b1d4af788552bb354dd438041fd7072989a876cdbdf4e7dc",
-  "previous_release_id": "c7ea07a92fb9ed1fa9cb3500abc2eadf24a8d4b05ead463e2dadce79f19c8173",
-  "created_at": "2026-12-04T05:34:21.148437+00:00",
+  "release_id": "e8f15668702667ca1a13006cfd51560c4f10c429d49a9de0f605b1b4c2a1e306",
+  "previous_release_id": "2c2e44e560b31e98b1d4af788552bb354dd438041fd7072989a876cdbdf4e7dc",
+  "created_at": "2026-12-04T06:10:35.030151+00:00",
   "files": [
     {
-      "path": "assets/index-CQtV5lrg.js",
-      "sha256": "237bfe7f45c172bac6567bd1735215d052f5a7d529e46e2edf9cb72e4da6ec52",
-      "size": 445432
+      "path": "assets/index-BHAEHq44.js",
+      "sha256": "3bfc82814706cc0d6a7f033b347da1c13b37e3025696edac347218213ce16e77",
+      "size": 447319
     },
     {
       "path": "assets/index-CesZy_j7.css",
@@ -17,7 +17,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "6687380f6b916c2e3b26b0d62afcd15342edd3a047eabd4710406534d23c143b",
+      "sha256": "5a236846d348f1d77859f0a60c5a0a754d6c1069454b465a316ea612a2209632",
       "size": 514
     }
   ]
