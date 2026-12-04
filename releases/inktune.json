@@ -1,23 +1,23 @@
 {
   "version": 1,
   "site_id": "inktune",
-  "release_id": "b1e54eeb4c6a911dd480247b2efa9cba977dc4a13f260b903bdef803d00a7800",
-  "previous_release_id": "25ab40fdd4abae58f4200f70aab971eb23190a345efa5164844b5a27fab7d9f5",
-  "created_at": "2026-12-04T08:41:55.013535+00:00",
+  "release_id": "eb10eebc784df36b3d3638a74cfab4992be54dca3429bc20c0168944aecc0c89",
+  "previous_release_id": "b1e54eeb4c6a911dd480247b2efa9cba977dc4a13f260b903bdef803d00a7800",
+  "created_at": "2026-12-04T09:39:55.913908+00:00",
   "files": [
     {
-      "path": "assets/index-BM0dYIGl.css",
-      "sha256": "aadfeee3a65632bf6a8b56b35ed6194f222be3923a51f331641b0d2859c6fe64",
-      "size": 13447
+      "path": "assets/index-Cn0asWZ1.js",
+      "sha256": "8addb55acab210ce0e3f6add9e8ea7a0bac8300f22f8e070f98eb1287b587dc3",
+      "size": 455675
     },
     {
-      "path": "assets/index-DIdXoX8D.js",
-      "sha256": "218b24b72999880a0f1adbbc7266d34c13e1da0c179c199b38fcce0a362029a8",
-      "size": 451723
+      "path": "assets/index-E6-OqvQC.css",
+      "sha256": "7d043cfe7683d88092a9f3cd55ac9e1598eb972d59ac2bb5575e9d9b2a165b27",
+      "size": 16170
     },
     {
       "path": "index.html",
-      "sha256": "ce86376d670144abc80f166a10c9e23aaafc239e1547dca68d53714649c81ac8",
+      "sha256": "1624c1c0c8e3f6b08e5a0095b3b2a0146f33ddef446f4452f2d68f8d54abded0",
       "size": 514
     }
   ]
