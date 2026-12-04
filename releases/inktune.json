@@ -1,23 +1,23 @@
 {
   "version": 1,
   "site_id": "inktune",
-  "release_id": "3dbf206ddaf4ae9a3be631d2c1115e04fdaf8fe69adf6cd7031438fb5e00707b",
-  "previous_release_id": "0e3dd5111eba31be22343ae9a3abc7d85fc959746dc535eb3b7b8a75e6f9a71d",
-  "created_at": "2026-12-03T23:56:52.198959+00:00",
+  "release_id": "c7ea07a92fb9ed1fa9cb3500abc2eadf24a8d4b05ead463e2dadce79f19c8173",
+  "previous_release_id": "3dbf206ddaf4ae9a3be631d2c1115e04fdaf8fe69adf6cd7031438fb5e00707b",
+  "created_at": "2026-12-04T01:30:53.765436+00:00",
   "files": [
     {
-      "path": "assets/index-BNeGg84F.js",
-      "sha256": "5e5b79abe7329e3f598add9dd042f352a1acda9893f94c726b0ae6b1a04a5f20",
-      "size": 393444
+      "path": "assets/index-BRJNBDh1.css",
+      "sha256": "827b84fe2bcd45853aa5acbb39bb3f7359527f04e23a5c2dca83a69518208792",
+      "size": 11792
     },
     {
-      "path": "assets/index-n623N29h.css",
-      "sha256": "38d931b3f9996a7868485586bc9ebda6f43463d9546797173397357b02cd5389",
-      "size": 11259
+      "path": "assets/index-D00VzS1-.js",
+      "sha256": "daa390028f44c8276fd35139acf7473651996bc103306c886fb2710dc1ebc06b",
+      "size": 418436
     },
     {
       "path": "index.html",
-      "sha256": "4df883dbafceee018f23c1cb63905f9f2ff1a2d6d0beb078a57fd5aee18bb650",
+      "sha256": "5ab02012671005ae1668af580ee64ffcd418de13a98d35484babf1df9ace4e13",
       "size": 514
     }
   ]
