@@ -1,23 +1,23 @@
 {
   "version": 1,
   "site_id": "gutian-radar",
-  "release_id": "b6e2fb5075eb923999f4c44831a3b533f941eb51e5240a194be919d2efa601e3",
-  "previous_release_id": "496fe3f7d856b9b75bda988c4c8913beb7dddfa3a18194e332de9643211e5a43",
-  "created_at": "2026-12-04T03:54:58.561547+00:00",
+  "release_id": "8ce580f0d2e9252f0951fc7229723d3df975331c217cd056ed08dbc7624c6a30",
+  "previous_release_id": "b6e2fb5075eb923999f4c44831a3b533f941eb51e5240a194be919d2efa601e3",
+  "created_at": "2026-12-08T03:48:02.098332+00:00",
   "files": [
     {
-      "path": "assets/index-6cqphR77.css",
-      "sha256": "3ea499812c6abe56c762c0f450c668adb024d0ae97f74f2d1fd29e96fc68b907",
-      "size": 18059
+      "path": "assets/index-COxHwdfz.css",
+      "sha256": "0bfd0c735bed1dd49bee2b22cd5b647d52021a27d2c502bd47ad772d8642d67a",
+      "size": 23650
     },
     {
-      "path": "assets/index-DKFTMo9M.js",
-      "sha256": "79fa8eb23e1b4c7ecbd6750c0d9c938fa3d356b9fd2010c15c9a30388799f161",
-      "size": 560603
+      "path": "assets/index-D4aYC2dE.js",
+      "sha256": "58cb2b4c38ed95458251682a7f86f6d9935a510445d4af98b26eed6cf95740af",
+      "size": 647213
     },
     {
       "path": "index.html",
-      "sha256": "9276e7c736fdaa79a297d601e92d3c79c6c4e7715498e9f4e4c4d8326b43da44",
+      "sha256": "0abeb51345e411ca9e9af757202f1c1feccb490da0fd6c7186751a5e0136da53",
       "size": 426
     }
   ]
