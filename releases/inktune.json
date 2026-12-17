@@ -1,23 +1,23 @@
 {
   "version": 1,
   "site_id": "inktune",
-  "release_id": "c96d92508276c6c7b28c2b5ab50c4d2a6beddd5604eecc4344191afaf3c6e0c2",
-  "previous_release_id": "54fae97e2cbd0c430329507c6da74a5e61fc925c673b3a560d533541ed29d6d6",
-  "created_at": "2026-12-16T09:43:30.487510+00:00",
+  "release_id": "dcb628a8f8665b92d682e2b8ece33b74d77fd3d578fee7e2d050103cc85905dc",
+  "previous_release_id": "c96d92508276c6c7b28c2b5ab50c4d2a6beddd5604eecc4344191afaf3c6e0c2",
+  "created_at": "2026-12-17T07:02:51.943035+00:00",
   "files": [
     {
-      "path": "assets/index-BEnZ1YCs.js",
-      "sha256": "07e65dc8b5c7c6f321a9b5561acd7d933f62589ed8ff000e08a32dd31ae4c8f0",
-      "size": 267735
+      "path": "assets/index-BJFnReCZ.css",
+      "sha256": "4400e43c43dc9078244b5ec6fa65d41d468d2b6eee182217aef4e0da762e0a50",
+      "size": 16617
     },
     {
-      "path": "assets/index-DtJTuttf.css",
-      "sha256": "d6d7b61a7db3a672b17dd3a51db317cf79bffb2483b363253a8b2b67d6512a3f",
-      "size": 15041
+      "path": "assets/index-BPi_Q0uF.js",
+      "sha256": "c013d7df7e8aa58ca2fd91b66baad648f29f5da318aae1abee3cd9ec9b0b9eec",
+      "size": 332114
     },
     {
       "path": "index.html",
-      "sha256": "60be6a8e328d154d58a615f60264efbefb6624712cd91e4fd9158612ac78adce",
+      "sha256": "af172abad79a9264acbe1db42137b725d8e5bde4fa9d4c7ef0e9bc807fd99b82",
       "size": 514
     }
   ]
